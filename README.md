@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👨‍💻 FrescoFrag // The Strategy Node
 
-<!--
-**frescofrag/frescofrag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Senior IT Technical Architect | Black Belt Martial Artist | Data-Driven Gamer**
 
-Here are some ideas to get you started:
+Benvenuto nel mio repository centrale. Qui applico il rigore dell'architettura software e della logica matematica alla decostruzione tattica del gameplay.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Methodology
+
+- **Architecting**: Cloud Systems, Distributed Logic, System Resilience.
+- **Gaming**: Game Theory, Build Optimization, Tactical Execution.
+- **Disciplines**: Taekwondo, Jujitsu.
+
+### 🛰️ Active Nodes
+
+- 🛡️ **[Strategy Repository](https://github.com/frescofrag/strategy)**: Log, build e analisi (_Dune: Awakening_, _Dune: Imperium_, etc.).
+- 📺 **[Twitch Channel](https://twitch.tv/frescofrag)**: Live tactical audits e sessioni strategiche.
+- 📺 **[YouTube Node](https://youtube.com/@FrescoFrag)**: Deep dives e archivio documentale.
+
+---
+*“Optimizing the meta, one coffee at a time. No hype, just execution.”*
